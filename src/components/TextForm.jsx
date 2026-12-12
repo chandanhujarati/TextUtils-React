@@ -45,7 +45,7 @@ function TextForm(props) {
   return (
     <>
     <div className="container my-3" style={{backgroundColor: props.mode === 'light' ? 'white' : '#0008fc'}}>
-      <h1>{props.heading} </h1>
+      <h1 style={{color: props.mode === 'light' ? 'black' : 'white'}}> {props.heading} </h1>
      
       <textarea className="form-control" style={{backgroundColor: props.mode === 'light' ? 'white' : '#0008fc'}} id="myBox" rows="8" value={text} onChange={handleOnChange}></textarea>
       <button className="btn btn-primary mx-3" onClick={handleUpClick}>Convert to Uppercase</button>
@@ -55,11 +55,11 @@ function TextForm(props) {
       <button className="btn btn-primary mx-3" onClick={handleExtraSpaces}>Remove Extra Spaces</button>
     </div>
     <div className="container" style={{backgroundColor: props.mode === 'light' ? 'white' : '#0008fc'}}>
-      <h1>Your text summary</h1>
+      <h1 style={{color: props.mode === 'light' ? 'black' : 'white'}}>Your text summary</h1>
       <p>{text.split(" ").length} words,{text.length} characters</p>
       <p>{0.008 * text.split(" ").length} Minutes read</p>
-      <h2>Preview</h2>
-      <p>{text.length > 0 ? text : "Enter text to preview"}</p>
+      <h2 style={{color: props.mode === 'light' ? 'black' : 'white'}}>Preview</h2>
+      <p style={{color: props.mode === 'light' ? 'black' : 'white'}}>{text.length > 0 ? text : "Enter text to preview"}</p>
     </div>
     </>
   );
